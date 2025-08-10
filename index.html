@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Nadhir Djebbi - Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <div class="content-overlay">
+        <nav class="navbar">
+            <div class="nav-content">
+                <div class="logo">MND</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <section id="home" class="hero">
+            <h1>Mohamed Nadhir Djebbi</h1>
+            <h2>Software Engineering Student</h2>
+            <p>Highly motivated software engineering student with strong foundations in algorithms, web development, and competitive programming. Passionate about creating full-stack applications and delivering clean, user-friendly solutions.</p>
+            <a href="#projects" class="cta-button">View My Work</a>
+            <div class="scroll-indicator"></div>
+        </section>
+        
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate software engineering student at the National Institute of Applied Sciences and Technology (INSAT), with a strong background in competitive programming and full-stack development.</p>
+                    <p>Currently pursuing my degree (2023-2028), I actively contribute to the ACM community as a competitive programming trainer, helping peers develop their algorithmic problem-solving skills.</p>
+                    <p>My journey began with a solid foundation in mathematics from Abu Kacem Chebbi High School, and has evolved into a comprehensive understanding of modern software development practices, from backend architecture to frontend user experiences.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Years Coding</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Major Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Languages</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills" class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-name">C/C++</div>
+                    <div class="skill-level">Expert</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">Java</div>
+                    <div class="skill-level">Expert</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">Python</div>
+                    <div class="skill-level">Advanced</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">JavaScript</div>
+                    <div class="skill-level">Expert</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">HTML/CSS</div>
+                    <div class="skill-level">Expert</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">PHP</div>
+                    <div class="skill-level">Expert</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">Symfony</div>
+                    <div class="skill-level">Advanced</div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-name">React</div>
+                    <div class="skill-level">Intermediate</div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="projects" class="section">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-title">E-commerce Platform</div>
+                    <div class="project-description">Full-stack e-commerce solution with comprehensive features including product management, shopping cart, user authentication, and secure checkout process.</div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">Symfony</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-title">Car Rental System</div>
+                    <div class="project-description">Comprehensive car rental management system currently in development, featuring vehicle inventory management, booking system, and customer portal.</div>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Express</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="section">
+            <h2>Get In Touch</h2>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://github.com/Med-nadhir-djebbi" target="_blank" class="social-link" title="GitHub">
+                    <img src="github.png" alt="GitHub" width="24" height="24">
+                </a>
+                <a href="https://linkedin.com/in/mohamed-nadhir-djebbi-80b9aa290/" target="_blank" class="social-link" title="LinkedIn">
+                    <img src="linkedin.png" alt="LinkedIn" width="24" height="24">
+                </a>
+                <a href="https://codeforces.com/profile/Ekkocystem" target="_blank" class="social-link" title="Codeforces">
+                    <img src="codeforces.png" alt="Codeforces" width="24" height="24">
+                </a>
+            </div>
+        </section>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
